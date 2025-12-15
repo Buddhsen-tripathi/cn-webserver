@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CN Webserver</title>
+</head>
+
+<body>
+    <h1>CN Webserver</h1>
+
+    <h2>Static</h2>
+    <a href="/hello.html">hello.html</a>
+
+    <h2>POST / CGI</h2>
+    <form action="/cgi-bin/echo.py" method="POST">
+        <input name="message" placeholder="Type something" />
+        <button type="submit">Send</button>
+    </form>
+
+    <h2>Security test</h2>
+    <a href="/../etc/passwd">Traversal attempt (should be 403)</a>
+</body>
+
+</html>
